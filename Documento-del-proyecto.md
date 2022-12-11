@@ -44,8 +44,34 @@ Debe dar una visión general del proceso que ha seguido enlazándolo con las her
 
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+Durante el desarrollo del proyecto, los integrantes del grupo han usado el mismo entorno de desarrollo. Como IDE se ha usado Visual Studio Code,ya que todos los miembros del equipo estaban acostumbrados a esta herramienta.Como sistema operativo se ha usado Ubuntu 24.04.1 LTS tal y como se pedía en la asignatura, y para la ejecución del sistema se ha usado un entorno virtual de python en el que se instalan todas las dependencias necesarias para la correcta ejecución de la aplicación.
 
+Para la instalación del sistema operativo, todos los integrantes de nuestro grupo han utilizado un USB booteable el cual instala la versión de Ubuntu 24.04.1 LTS. Todos los integrantes del grupo al completo han instalado Ubuntu en una partición de sus discos duros (Carlos Cano Gómez, Ángel Martín Núñez y Ginés Pastor Fernández), ya que era lo más cómodo para trabajar con la asignatura.
+
+Para desplegar el proyecto correctamente es necesario utilizar un sistema operativo Linux, y seguir los pasos que se enumeran ahora:
+
+* 1. Descargar o clonar el repositorio del proyecto que se encuentra en: [https://github.com/Decide-Part-Utrera/decide-part-utrera-3](https://github.com/Decide-Part-Utrera/decide-part-utrera-3).
+
+* 1. Crear un entorno virtual en su propia maquina y activarlo:
+* 1. python3 -m venv [nombre del entorno, p.e. "enV"] --> con este comando se crea el entorno virtual
+* 1. source [nombre del entorno, p.e. “egc”]/bin/activate --> con este comando activamos el entorno virtual
+
+* 1. Accedemos ahora al archivo requirement.txt y comprobamos que lo que contiene este archivo es lo siguiente:
+* 1. Django==2.0
+* 1. pycryptodome==3.6.6
+* 1. djangorestframework==3.7.7
+* 1. django-cors-headers==2.1.0
+* 1. requests==2.18.4
+* 1. django-filter==1.1.0
+* 1. psycopg2==2.8.4
+* 1. django-rest-swagger==2.2.0
+* 1. coverage==4.5.2
+* 1. django-nose==1.4.6
+* 1. jsonnet==0.12.1
+
+* 1. Instalamos los requisitos para el funcionamiento del proyecto: pip install -r requirements.txt
+
+* 1. Por último, instalamos PostgreSQL:
 
 
 ### Ejercicio de propuesta de cambio
