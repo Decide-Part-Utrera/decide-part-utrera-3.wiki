@@ -39,7 +39,16 @@ Se explicará el sistema desarrollado desde un punto de vista funcional y arquit
   
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente.
+Para la realización del proyecto, de decidió realizar una integración junto a otros dos grupos. De esta forma, se opta por un proyecto part.  
+
+Para dicha integración se creó una organización dentro de GitHub, desde la cual partirían los tres repositorios de los grupos y el repositorio final donde se integraría todo.  
+
+La estructura tomada para el desarrollo consiste en un fork desde el repositorio proporcionado de decide y, desde este, otros tres forks correspondientes a cada uno de los distintos grupos.  
+
+Para comunicarnos, tanto dentro de un mismo grupo, como entre los diferentes grupos, se han utilizado las herramientas WhatsApp y Discord, dos aplicaciones que todos los integrantes del proyecto conocían a la perfección y que, por tanto, han agilizado los procesos de comunicación.  
+
+En cuanto la estructura de commits, los grupos se pusieron de acuerdo entre ellos para mantener una línea similar. En nuestro caso, se ha utilizado un titulo con el nombre de la tarea para que el resto de miembros del grupo conocieran fácilmente que encontrarían en dicho commit. Por otro lado, en otro de los grupos, además del título, han desarrollado una breve descripción.
+
 
 
 
