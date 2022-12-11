@@ -28,11 +28,11 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ## Resumen ejecutivo (800 palabras aproximadamente)
 La labor de nuestro equipo consiste en ofrecer funcionalidades relacionadas al postprocesado de una votación. Mediante el postprocesado se busca evaluar los resultados de una votación y asignarle una puntuación al resultado final, según el tipo de postprocesado que se haya escogido. El trabajo se ha dividido en 3 partes, en las que cada miembro implementa un tipo de postprocesado, de orma que habrá varias maneras de tratar las puntuaciones asociadas a las votaciones, pudiendo dar lugar a diferentes puntuaciones dependiendo del método que se escoja. Las funcionalidades implementadas son las siguientes:
 
-* **Ley d'Hont:** este método consiste en dividir los resultados obtenidos en cada una de las opciones y el número de escaños asignados a esa opción más uno. Reparte los escaños dentro de una circunscripción de manera proporcional. Para cada escaño a asignar, se calcula el cociente de cada opción, y a los cocientes más altos serán aquellos a los que se le asigne un escaño. Este sistema es el utilizado en las elecciones políticas en España para contar los escaños de cada partido.
+* **Ley d'Hont**: este método consiste en dividir los resultados obtenidos en cada una de las opciones y el número de escaños asignados a esa opción más uno. Reparte los escaños dentro de una circunscripción de manera proporcional. Para cada escaño a asignar, se calcula el cociente de cada opción, y a los cocientes más altos serán aquellos a los que se le asigne un escaño. Este sistema es el utilizado en las elecciones políticas en España para contar los escaños de cada partido.
 
-* **Múltiples preguntas:** Se decidió ofrecer una propuesta que permitiese realizar votaciones con más de una pregunta. En un principio, el trabajo solo soportaba una votación para una pregunta de la que se realizaba el postprocesado tras el recuento. Gracias al nuevo método implementado, será posible realizar votaciones con más de una pregunta y posteriormente postprocesar los resultados y ordenarlos de mayor a menor.
+* **Múltiples preguntas**: Se decidió ofrecer una propuesta que permitiese realizar votaciones con más de una pregunta. En un principio, el trabajo solo soportaba una votación para una pregunta de la que se realizaba el postprocesado tras el recuento. Gracias al nuevo método implementado, será posible realizar votaciones con más de una pregunta y posteriormente postprocesar los resultados y ordenarlos de mayor a menor.
 
-* **Método Imperiali:** Método de postprocesado de una votación que se utilizó en Italia, entre los años 1956 y 1991. Este método consiste en aplicar una fórmula que se utiliza en los sistemas de representación proporcional con el fin de representar el número de votos requeridos para obtener un escaño. Si se elige un número “n” de escaños y se recogen “m” votos válidos, se establece un cociente ‘q’ que servirá para repartir los votos. Este cociente se calcula de la siguiente manera: “q = m / (n+2)”, aproximando el resultado al entero más próximo. Por lo que de esta manera se hará un reparto de escaños en cuanto a la cantidad de votos recibidos por cada candidato, siendo el número de escaños el cociente de dividir el número de votos entre ‘q’. Además, si al hacer el reparto de escaños todavía queda alguno que no se le haya asignado a ningún partido, este se asignará por el método del resto mayor; en este método se le asigna el escaño al partido que más votos residuo tenga, siendo votos residuo el resto de dividir el número de votos entre ‘q’.
+* **Método Imperiali**: Método de postprocesado de una votación que se utilizó en Italia, entre los años 1956 y 1991. Este método consiste en aplicar una fórmula que se utiliza en los sistemas de representación proporcional con el fin de representar el número de votos requeridos para obtener un escaño. Si se elige un número “n” de escaños y se recogen “m” votos válidos, se establece un cociente ‘q’ que servirá para repartir los votos. Este cociente se calcula de la siguiente manera: “q = m / (n+2)”, aproximando el resultado al entero más próximo. Por lo que de esta manera se hará un reparto de escaños en cuanto a la cantidad de votos recibidos por cada candidato, siendo el número de escaños el cociente de dividir el número de votos entre ‘q’. Además, si al hacer el reparto de escaños todavía queda alguno que no se le haya asignado a ningún partido, este se asignará por el método del resto mayor; en este método se le asigna el escaño al partido que más votos residuo tenga, siendo votos residuo el resto de dividir el número de votos entre ‘q’.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
@@ -47,9 +47,22 @@ La estructura tomada para el desarrollo consiste en un fork desde el repositorio
 
 Para comunicarnos, tanto dentro de un mismo grupo, como entre los diferentes grupos, se han utilizado las herramientas WhatsApp y Discord, dos aplicaciones que todos los integrantes del proyecto conocían a la perfección y que, por tanto, han agilizado los procesos de comunicación.  
 
-En cuanto la estructura de commits, los grupos se pusieron de acuerdo entre ellos para mantener una línea similar. En nuestro caso, se ha utilizado un titulo con el nombre de la tarea para que el resto de miembros del grupo conocieran fácilmente que encontrarían en dicho commit. Por otro lado, en otro de los grupos, además del título, han desarrollado una breve descripción.
+En cuanto la estructura de commits, los grupos se pusieron de acuerdo entre ellos para mantener una línea similar. En nuestro caso, se ha utilizado un titulo con el nombre de la tarea para que el resto de miembros del grupo conocieran fácilmente que encontrarían en dicho commit. Por otro lado, en otro de los grupos, además del título, han desarrollado una breve descripción.  
 
+Así mismo, los grupos han contado con la Wiki de GitHub para realizar la documentación. Para ello, todos han seguido unas plantillas proporcionadas en la que se debía incluir una portada que agilizara el reconocimiento del equipo, el documento del proyecto que debía explicar, entre otras cosas, las funcionalidades al detalle, el proceso de desarrollo y el entorno preparado, y un diario de equipo donde se iban detallando las actas realizadas.  
 
+Además de las herramientas ya mencionadas, se han utilizado otras que facilitaran el seguimiento y desarrollo del proyecto, quedando la mayoría de estas en común con el resto de grupos:  
+
+* **Codacy/SonarCloud**: es una plataforma que se utiliza para qrealizar análisis automáticos del código de nuestros programas. Su uso ha ayudado al cumplimiento de buenas prácticas y a no aumentar la deuda técnica del proyecto.
+* **LiveShare**: es una extensión de Visual Studio Code que permite trabajar varias personas al mismo tiempo sobre la misma rama y compartiendo una única consola. Aunque mayoritariamente se ha trabajado individualmente, su uso ha evitado la aparición de incompatibilidades varias veces.
+* **Clockify**: es una herramienta que permite medir el tiempo dedicado a cada tarea. Su uso ha permitido llevar un control de las horas invertidas en el proyecto de cada uno de los miembros y, por tanto, un seguimiento de que todos los participantes trabajaran por igual.  
+
+Para la implementación de las funcionalidades añadidas, hemos seguido los siguientes pasos:  
+1. Se crea la issue en GitHub y se le añade a la persona correspondiente.
+2. Una vez la persona asignada se ponga a trabajar en la tarea, debe crear la rama y mover en el tablero kanban la tarea a In Progress. 
+3. Una vez finalizada la tarea, el integrante debe subir los commits a su rama y realizar una pull request a la rama develop.
+4. Un integrante diferente al autor debe revisar la pull request y este, o el propio autor con el visto bueno del revisor, hacer el merge hacia la rama develop.
+5. Tras esto, el desarrollador debe mover su tarea a Done y cerrar la issue.
 
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
@@ -61,11 +74,11 @@ Para desplegar el proyecto correctamente es necesario utilizar un sistema operat
 
 1. Descargar o clonar el repositorio del proyecto que se encuentra en: [https://github.com/Decide-Part-Utrera/decide-part-utrera-3](https://github.com/Decide-Part-Utrera/decide-part-utrera-3).
 
-1. Crear un entorno virtual en su propia maquina y activarlo:
+2. Crear un entorno virtual en su propia maquina y activarlo:
 *     python3 -m venv [nombre del entorno, p.e. "enV"] --> con este comando se crea el entorno virtual
 *     source [nombre del entorno, p.e. “egc”]/bin/activate --> con este comando activamos el entorno virtual
 
-1. Accedemos ahora al archivo requirement.txt y comprobamos que lo que contiene este archivo es lo siguiente:
+3. Accedemos ahora al archivo requirement.txt y comprobamos que lo que contiene este archivo es lo siguiente:
 *   <code>Django==2.0</code>
 *   <code>pycryptodome==3.6.6</code>
 *   <code>djangorestframework==3.7.7</code>
@@ -79,9 +92,9 @@ Para desplegar el proyecto correctamente es necesario utilizar un sistema operat
 *   <code>jsonnet==0.12.1</code>
 
 
-1. Instalamos los requisitos para el funcionamiento del proyecto: <code>pip install -r requirements.txt</code>
+4. Instalamos los requisitos para el funcionamiento del proyecto: <code>pip install -r requirements.txt</code>
 
-1. Por último, instalamos PostgreSQL:
+5. Por último, instalamos PostgreSQL:
 
 
 ### Ejercicio de propuesta de cambio
