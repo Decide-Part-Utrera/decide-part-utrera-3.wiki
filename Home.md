@@ -18,6 +18,6 @@
 
 
 ## Equipos participantes en el proyecto:
-* decide-part-utrera-1
-* decide-part-utrera-2
-* decide-part-utrera-3
+* [decide-part-utrera-1](https://github.com/Decide-Part-Utrera/decide-part-utrera-1.git)
+* [decide-part-utrera-2](https://github.com/Decide-Part-Utrera/decide-part-utrera-2.git)
+* [decide-part-utrera-3](https://github.com/Decide-Part-Utrera/decide-part-utrera-3.git)
