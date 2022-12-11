@@ -1,8 +1,23 @@
-Welcome to the decide-part-utrera-3 wiki!  
-Proyecto realizado para la asignatura: Evolución y Gestión de la Configuración
+# decide-part-utrera-3
+
+* grupo 1
+* Curso escolar: 2022/2023
+* Asignatura: Evolución y gestión de la configuración
+## Miembros del equipo (en orden alfabético por apellido): escala del 1 al 10 según la implicación de cada miembro.
+
+| Miembro | Implicación |
+| ------------- | ------------- |
+| [Cano Gómez, Carlos](https://github.com/carloscg00) | [10] |
+| [Martín Núñez, Ángel](https://github.com/angmarnun1) | [10] |
+| [Pastor Fernández, Ginés](https://github.com/Ginpasfer) | [10] |
+
+
+## Enlaces de interés:
+* [repositorio de código](https://github.com/Decide-Part-Utrera/decide-part-utrera-3.git)
+* [sistema desplegado](por realizar) 
+
 
 ## Equipos participantes en el proyecto:
 * decide-part-utrera-1
 * decide-part-utrera-2
 * decide-part-utrera-3
-
