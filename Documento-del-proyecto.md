@@ -53,24 +53,24 @@ Para desplegar el proyecto correctamente es necesario utilizar un sistema operat
 1. Descargar o clonar el repositorio del proyecto que se encuentra en: [https://github.com/Decide-Part-Utrera/decide-part-utrera-3](https://github.com/Decide-Part-Utrera/decide-part-utrera-3).
 
 1. Crear un entorno virtual en su propia maquina y activarlo:
-*   python3 -m venv [nombre del entorno, p.e. "enV"] --> con este comando se crea el entorno virtual
-*   source [nombre del entorno, p.e. “egc”]/bin/activate --> con este comando activamos el entorno virtual
+*     python3 -m venv [nombre del entorno, p.e. "enV"] --> con este comando se crea el entorno virtual
+*     source [nombre del entorno, p.e. “egc”]/bin/activate --> con este comando activamos el entorno virtual
 
 1. Accedemos ahora al archivo requirement.txt y comprobamos que lo que contiene este archivo es lo siguiente:
-*   Django==2.0
-*   pycryptodome==3.6.6
-*   djangorestframework==3.7.7
-*   django-cors-headers==2.1.0
-*   requests==2.18.4
-*   django-filter==1.1.0
-*   psycopg2==2.8.4
-*   django-rest-swagger==2.2.0
-*   coverage==4.5.2
-*   django-nose==1.4.6
-*   jsonnet==0.12.1
+*   <code>Django==2.0</code>
+*   <code>pycryptodome==3.6.6</code>
+*   <code>djangorestframework==3.7.7</code>
+*   <code>django-cors-headers==2.1.0</code>
+*   <code>requests==2.18.4</code>
+*   <code>django-filter==1.1.0</code>
+*   <code>psycopg2==2.8.4</code>
+*   <code>django-rest-swagger==2.2.0</code>
+*   <code>coverage==4.5.2</code>
+*   <code>django-nose==1.4.6</code>
+*   <code>jsonnet==0.12.1</code>
 
 
-1. Instalamos los requisitos para el funcionamiento del proyecto: pip install -r requirements.txt
+1. Instalamos los requisitos para el funcionamiento del proyecto: <code>pip install -r requirements.txt</code>
 
 1. Por último, instalamos PostgreSQL:
 
