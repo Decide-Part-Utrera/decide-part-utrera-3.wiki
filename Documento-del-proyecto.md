@@ -4,7 +4,7 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Cano Gómez, Carlos](https://github.com/carloscg00) | hh | XX | YY | ZZ | II | Descripción breve 
+[Cano Gómez, Carlos](https://github.com/carloscg00) | hh | XX | YY | ZZ | II | Implementación de la funcionalidad recuento Borda, así como sus pruebas correspondientes. 
 [Martín Núñez, Ángel](https://github.com/angmarnun1) | hh | XX | YY | ZZ | II | Implentación de la funcionalidad de votaciones con varias preguntas y sus respectivos tests.
 [Mendoza Matos, Sergio Eduardo](https://github.com/sergiomdza) | hh | XX | YY | ZZ | II | Descripción breve
 [Pastor Fernández, Ginés](https://github.com/Ginpasfer) | hh | XX | YY | ZZ | II | Implementación de la funcionalidad Ley Dhont y método Imperiali, así como sus pruebas correspondientes.
