@@ -9,7 +9,7 @@
 | ------------- | ------------- |
 | [Cano Gómez, Carlos](https://github.com/carloscg00) | [10] |
 | [Martín Núñez, Ángel](https://github.com/angmarnun1) | [10] |
-| [Mendoza Matos, Sergio](https://github.com/sergiomdza) | [10] |
+| [Mendoza Matos, Sergio Eduardo](https://github.com/sergiomdza) | [10] |
 | [Pastor Fernández, Ginés](https://github.com/Ginpasfer) | [10] |
 
 
