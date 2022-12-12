@@ -36,7 +36,116 @@ La labor de nuestro equipo consiste en ofrecer funcionalidades relacionadas al p
 * **Método Imperiali**: Método de postprocesado de una votación que se utilizó en Italia, entre los años 1956 y 1991. Este método consiste en aplicar una fórmula que se utiliza en los sistemas de representación proporcional con el fin de representar el número de votos requeridos para obtener un escaño. Si se elige un número “n” de escaños y se recogen “m” votos válidos, se establece un cociente ‘q’ que servirá para repartir los votos. Este cociente se calcula de la siguiente manera: “q = m / (n+2)”, aproximando el resultado al entero más próximo. Por lo que de esta manera se hará un reparto de escaños en cuanto a la cantidad de votos recibidos por cada candidato, siendo el número de escaños el cociente de dividir el número de votos entre ‘q’. Además, si al hacer el reparto de escaños todavía queda alguno que no se le haya asignado a ningún partido, este se asignará por el método del resto mayor; en este método se le asigna el escaño al partido que más votos residuo tenga, siendo votos residuo el resto de dividir el número de votos entre ‘q’.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
+El subsitema realizado por los componentes de nuestro equipo de trabajo se enfoca en el módulo de postprocesado, encargado de recibir la información obtenida del módulo voting, postprocesarla (como su nombre indica) y pasarla al módulo de visualización.
+Nuestro incremento ha consistido en crear 5 funciones relacionadas al postprocesado.
+
+Nuestro desarrollo se ha concentrado en la edición de dos archivos incluidos en la carpeta decide del proyecto, views.py y tests.py. En el archivo views.py se han implementado las funciones realizadas, y en el archivo test.py se ha comprobado con varios test para cada método, que estos funcionan tal y como era previsto.
+
+Los métodos realizados por nuestro equipo se resumen en el siguiente listado:
+-       Implementación de la aplicación de paridad a los resultados (issue #1)
+-	Implementación del algoritmo de la ley d'Hont (issue #2)
+-	Implementación del algoritmo de recuento Borda (issue #3)
+-	Implementación del soporte de diferentes tipos de votación (issue #4)
+-	Implementación del algoritmo de Imperiali (issue #7)
+
+Para que estas mejoras se reflejaran visualmente en la aplicación desplegada, tuvimos que realizar los siguientes cambios en el subsistema Voting:
+-	Implementación de la introducción del número de escaños deseado para la votación
+-	Implementación de la selección de tipo de votación deseada
+
+Para ello, se ha modificado el modelo Voting dentro del archivo models.py para que se pueda introducir el número de escaños que queremos incluir a la votación, además de un campo para la selección del tipo deseado.
+
+**Ley d’Hont**
+Este método implementa la funcionalidad de la ley d’Hont para el módulo de postprocesado. Le pasamos como parámetros las opciones, con el número de votos obtenidos para cada una, y el número de escaños a asignar entre todas las opciones.
+
+En esta función, primero recorremos cada una de las opciones pasadas como parámetro, para asignarle el valor 0 a su atributo ‘postproc’.
+Luego, creamos una variable ‘escano’, que irá cogiendo valores desde el 0 hasta el valor ‘numEscanos’ pasado como parámetro.
+Dentro de este bucle, creamos una lista vacía ‘recuento’. Luego, volvemos a recorrer las opciones pasadas.
+Para cada opción, creamos una variable r, cuyo valor será el resultado de la división entre el valor de ‘votes’ de dicha opción, y el valor de ‘postproc’ (+1) también de dicha opción. Este valor será añadido al final de la lista creada.
+Luego de este bucle de opciones, pero aún dentro del bucle de rango; crearemos una variable ‘ganador’ cuyo valor será la posición del valor más alto de la lista ‘recuento’. Después, incrementaremos en 1 el valor ‘postproc’ de la opción ganadora.
+Finalmente, devolveremos como respuesta la variable options.
+
+A este método le llamamos cuando elegimos el valor ‘DHONT’ como tipo de la votación.
+
+Hemos realizado 5 test relacionados a este algoritmo, para comprobar diferentes situaciones de votos:
+-	Con resultados fácilmente calculables a mano
+-	Con opciones muy repartidas
+-	Con opciones poco repartidas
+-	Sin escaños
+-	Con mismo número de votos para todas las opciones
+
+Para todos estos test, primero definimos el tipo de la votación, que en este caso será ‘DHONT’. Luego definimos las opciones existentes, con los diferentes valores de ‘votes’ escogidos, y definimos el número de escaños a repartir.
+Después, se especificarán los resultados esperados, y por último se comprobará que la respuesta sea 200 OK y que el resultado sea el esperado.
+
+**Algoritmo de recuento Borda**
+Este método implementa la funcionalidad del algoritmo de recuento Borda para el módulo de postprocesado. Le pasamos como parámetros las opciones, con el número de votos obtenidos para cada una. Dicho algoritmo no se usa para el reparto de escaños, sino para un procesado de los votos recogidos. Este recuento puede ser compatible a los diferentes algoritmos de repartos de escaños.
+
+En esta función, primero hacemos una copia de las opciones introducidas, en una variable de nombre ‘res’.
+Recorreremos las opciones existentes en la variable ‘res’. Crearemos una variable ‘votosTotal’ de valor 0, crearemos una variable ‘opciones’ que contiene el número de opciones existentes.
+Luego, inicializaremos un bucle con una variable ‘i’, que tomará valores desde 0 hasta el valor ‘opciones’.
+Crearemos una variable ‘votosOpcion’, cuyo valor es la posición ‘i’ en el atributo ‘votes’ de dicha opción.
+Crearemos una variable ‘votosBorda’, cuyo valor será el resultado de la multiplicación entre el valor de la variable ‘votosOpcion’ y el valor de la variable ‘opciones’ menos la variable ‘i’.
+Luego, a la variable ‘valorTotal’ le sumaremos el valor calculado en ‘votosBorda’.
+Fuera del bucle rango, pero aún dentro del bucle de opciones, asignaremos el valor de la variable ‘votosTotal’ al atributo ‘votes’ de la opción recorrida.
+Fuera del bucle de opciones, ordenaremos la variable ‘res’ en sentido decreciente según los valores de los atributos ‘votes’.
+Finalmente, devolveremos la variable ‘res’.
+
+Como se ha mencionado anteriormente, esta función no está orientada al reparto de escaños, sino a un recuento de tipo Borda de los votos recogidos. A la hora de usar este algoritmo, deberemos hacer una llamada al método desde el parámetro options que le pasamos a los métodos de Imperiali o D’Hont.
+
+Este algoritmo lo hemos realizado como complemento a los algoritmos D’Hont e Imperiali, y se han realizado 6 test correspondientes a dichas opciones:
+-	Uno con recuento de votos aleatorios, y algoritmo D’Hont
+-	Uno con recuento de votos iguales, y algoritmo D’Hont
+-	Uno con recuento de votos iguales, y algoritmo D’Hont sin número de escaños
+-	Uno con recuento de votos aleatorios, y algoritmo Imperiali
+-	Uno con recuento de votos iguales, y algoritmo Imperiali
+-	Uno con recuento de votos iguales, y algoritmo Imperiali sin número de escaños
+
+Para todos estos test, primero definimos el tipo de la votación, que en este caso será ‘DHONTBORDA’ o ‘IMPERIALIBORDA’. Luego definimos las opciones existentes, con los diferentes valores de ‘votes’ escogidos (que serán listas), y definimos el número de escaños a repartir.
+Después, se especificarán los resultados esperados, y por último se comprobará que la respuesta sea 200 OK y que el resultado sea el esperado.
+
+**Imperiali**
+Este método implementa la funcionalidad del algoritmo Imperiali para el módulo de postprocesado. Le pasamos como parámetros las opciones, con el número de votos obtenidos para cada una, y el número de escaños a asignar entre todas las opciones.
+
+En esta función, creamos una variable ‘votosTotales’ de valor 0. Recorremos las opciones pasadas como parámetro, y para cada una de ellas sumamos a la variable ‘votosTotales’ el valor de su atributo ‘votes’.
+
+Si la variable ‘votosTotales’ es mayor que 0, y el valor del parámetro ‘numEscanos’ es mayor que 0, y si ‘votosTotales’ es mayor que ‘numEscanos’ + 2, crearemos una variable ‘q’ cuyo valor será el redondeo sin decimales de la división de ‘votosTotales’ entre ‘numEscanos’ + 2.
+Crearemos una variable ‘escanosAsig’ de valor 0.
+Recorreremos las opciones, y para cada una de ellas:
+-	Crearemos una variable ‘escanosSuelo’, que será la parte entera de la división del atributo ‘votes’ de la opción que estamos recorriendo, entre la variable ‘q’.
+-	Actualizaremos la opción recorrida, asignándole el valor de la variable ‘escanosSuelo’ al atributo ‘postProc’.
+-	Sumaremos el valor del atributo ‘postProc’ a la variable ‘escanosAsig’
+
+Luego, mientras la variable ‘escanosAsig’ sea menor que ‘numEscanos’:
+-	Recorreremos las opciones, y para cada una la actualizaremos dándole a su atributo ‘escanosRes’ el valor del atributo ‘votes’ menos el resultado de la multiplicación entre la variable ‘q’ y el atributo ‘postproc’.
+-	Ordenaremos las opciones en orden descendente según el atributo ‘escanosRes’.
+-	Crearemos una variable ‘opcionMasVotosResiduo’, cuyo valor será el primer elemento de la variable ‘options’, y actualizaremos su valor ‘postproc’ sumándole 1.
+-	Sumaremos una unidad a la variable ‘escanosAsig’.
+-	Para cada una de las opciones, borraremos el atributo ‘escanosRes’.
+Ordenaremos la variable ‘options’ según el atributo ‘postproc’.
+
+En el caso de que ‘votosTotales’ no hubiera sido mayor que ‘numEscanos’ + 2, entonces crearíamos una variable ‘escanos AsigQ’, de valor 0.
+Luego, para cada una de las opciones:
+-	Crearemos una variable escanosQ, que será la parte entera de la división de ‘numEscanos’ entre el número de opciones.
+-	Actualizaremos el atributo ‘postproc’ de la opción, dándole como valor ‘escanosQ’.
+-	Le sumaremos a la variable ‘escanosAsigQ’ el valor del atributo ‘postproc’.
+
+Si ‘escanosAsig’ fuera menor que ‘numEscanos’, entonces:
+-	Recorreremos las opciones, ordenándolas en orden decreciente según el atributo ‘votes’.
+-	Actualizaremos el atributo ‘postproc’ de la primera opción, sumándole 1.
+
+Fuera de dicho bucle if, devolveríamos como respuesta la variable ‘options’.
+
+En el caso de que ‘votosTotales’ no hubiese sido mayor que 0, o lo mismo con ‘numEscanos’, para cada una de las opciones hubiésemos puesto su atributo ‘postproc’ a valor 0, y habríamos devuelto como respuesta la variable ‘options’.
+
+A este método le llamamos cuando elegimos el valor ‘IMPERIALI’ como tipo de la votación.
+
+Hemos realizado 3 test relacionados a este algoritmo, para comprobar diferentes situaciones de votos:
+-	Con un número de votos aleatorio para cada opción
+-	Con mismo número de votos para todas las opciones
+-	Sin escaños
+
+Para todos estos test, primero definimos el tipo de la votación, que en este caso será ‘IMPERIALI’. Luego definimos las opciones existentes, con los diferentes valores de ‘votes’ escogidos, y definimos el número de escaños a repartir.
+Después, se especificarán los resultados esperados, y por último se comprobará que la respuesta sea 200 OK y que el resultado sea el esperado.
+
   
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
