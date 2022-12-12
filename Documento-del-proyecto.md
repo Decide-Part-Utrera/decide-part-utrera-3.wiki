@@ -76,7 +76,7 @@ Para desplegar el proyecto correctamente es necesario utilizar un sistema operat
 1. Descargar o clonar el repositorio del proyecto que se encuentra en: [https://github.com/Decide-Part-Utrera/decide-part-utrera-3](https://github.com/Decide-Part-Utrera/decide-part-utrera-3).
 
 2. Crear un entorno virtual en su propia maquina y activarlo:
-* **Comando para crear el entorno virtual**: `python3 -m venv [nombre del entorno, p.e. "enV"]`
+* **Comando para crear el entorno virtual**: `python3 -m venv [nombre del entorno, p.e. "egc"]`
 * **Comando para activar el entorno virtual**: `source [nombre del entorno, p.e. “egc”]/bin/activate virtual`
 
 3. Accedemos ahora al archivo requirement.txt y comprobamos que lo que contiene este archivo es lo siguiente:
