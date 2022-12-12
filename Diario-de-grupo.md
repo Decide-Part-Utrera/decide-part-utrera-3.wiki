@@ -5,6 +5,7 @@
 ## Miembros del grupo (en orden alfabético según apellido): 
 * [Cano Gómez, Carlos](https://github.com/carloscg00)
 * [Martín Núñez, Ángel](https://github.com/angmarnun1)
+* [Mendoza Matos, Sergio Eduardo](https://github.com/sergiomdza)
 * [Pastor Fernández, Ginés](https://github.com/Ginpasfer)
 
 
