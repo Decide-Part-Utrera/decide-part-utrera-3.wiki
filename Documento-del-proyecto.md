@@ -93,7 +93,8 @@ Para desplegar el proyecto correctamente es necesario utilizar un sistema operat
 *   <code>jsonnet==0.12.1</code>
 
 
-4. Instalamos los requisitos para el funcionamiento del proyecto: <code>pip install -r requirements.txt</code>
+4. Instalamos los requisitos para el funcionamiento del proyecto:   
+<code>pip install -r requirements.txt</code>
 
 5. Creamos nuestra base de datos con PostgreSQL:  
 `sudo su - postgres`  
