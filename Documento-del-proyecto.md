@@ -95,7 +95,10 @@ Para desplegar el proyecto correctamente es necesario utilizar un sistema operat
 
 4. Instalamos los requisitos para el funcionamiento del proyecto: <code>pip install -r requirements.txt</code>
 
-5. Por último, instalamos PostgreSQL:
+5. Por último, creamos nuestra base de datos con PostgreSQL:
+`sudo su - postgres`
+`psql -c "create user decide with password 'decide'"`
+`psql -c "create database decide owner decide"`
 
 
 ### Ejercicio de propuesta de cambio
