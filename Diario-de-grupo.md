@@ -27,7 +27,7 @@
 
 * Acuerdos tomados:
   * Acuerdo 2022-01-01: Módulo que se va a implementar
-  * Acuerdo 2022-01-01: Realización del acta de constitución
+  * Acuerdo 2022-01-02: Realización del acta de constitución
   
 ## ACTA 2022-02
 * Asistentes:
