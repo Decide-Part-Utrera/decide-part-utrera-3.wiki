@@ -19,8 +19,12 @@
 ## ACTA 2022-01
 * Asistentes:
   * Cano Gómez, Carlos
+  * Catalán Camacho, Ana
   * Martín Núñez, Ángel
+  * Mendoza Matos, Sergio Eduardo
   * Pastor Fernández, Ginés
+  * Prada Vázquez, Enrique
+
 * Acuerdos tomados:
   * Acuerdo 2022-01-01: Módulo que se va a implementar
   
