@@ -95,10 +95,17 @@ Para desplegar el proyecto correctamente es necesario utilizar un sistema operat
 
 4. Instalamos los requisitos para el funcionamiento del proyecto: <code>pip install -r requirements.txt</code>
 
-5. Por último, creamos nuestra base de datos con PostgreSQL:
-sudo su - postgres
-psql -c "create user decide with password 'decide'"
-psql -c "create database decide owner decide"
+5. Creamos nuestra base de datos con PostgreSQL:
+`sudo su - postgres`  
+`psql -c "create user decide with password 'decide'"`  
+`psql -c "create database decide owner decide"`  
+
+6. Tras esto entramos en la carpeta del proyecto y preparamos la base de datos con las primeras migraciones:  
+`./manage.py makemigrations`  
+`./manage.py migrate`  
+
+7. Por ultimo, creamos un super usuario para permitir el incio de sesión en el apartado de administrador:  
+`./manage.py createsuperuser`  
 
 
 ### Ejercicio de propuesta de cambio
