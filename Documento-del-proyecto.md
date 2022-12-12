@@ -42,7 +42,7 @@ Nuestro incremento ha consistido en crear 5 funciones relacionadas al postproces
 Nuestro desarrollo se ha concentrado en la edición de dos archivos incluidos en la carpeta decide del proyecto, views.py y tests.py. En el archivo views.py se han implementado las funciones realizadas, y en el archivo test.py se ha comprobado con varios test para cada método, que estos funcionan tal y como era previsto.
 
 Los métodos realizados por nuestro equipo se resumen en el siguiente listado:
--       Implementación de la aplicación de paridad a los resultados (issue #1)
+-	Implementación de la aplicación de paridad a los resultados (issue #1)
 -	Implementación del algoritmo de la ley d'Hont (issue #2)
 -	Implementación del algoritmo de recuento Borda (issue #3)
 -	Implementación del soporte de diferentes tipos de votación (issue #4)
@@ -54,7 +54,7 @@ Para que estas mejoras se reflejaran visualmente en la aplicación desplegada, t
 
 Para ello, se ha modificado el modelo Voting dentro del archivo models.py para que se pueda introducir el número de escaños que queremos incluir a la votación, además de un campo para la selección del tipo deseado.
 
-**Ley d’Hont**
+*Ley d’Hont*
 Este método implementa la funcionalidad de la ley d’Hont para el módulo de postprocesado. Le pasamos como parámetros las opciones, con el número de votos obtenidos para cada una, y el número de escaños a asignar entre todas las opciones.
 
 En esta función, primero recorremos cada una de las opciones pasadas como parámetro, para asignarle el valor 0 a su atributo ‘postproc’.
@@ -76,7 +76,7 @@ Hemos realizado 5 test relacionados a este algoritmo, para comprobar diferentes 
 Para todos estos test, primero definimos el tipo de la votación, que en este caso será ‘DHONT’. Luego definimos las opciones existentes, con los diferentes valores de ‘votes’ escogidos, y definimos el número de escaños a repartir.
 Después, se especificarán los resultados esperados, y por último se comprobará que la respuesta sea 200 OK y que el resultado sea el esperado.
 
-**Algoritmo de recuento Borda**
+*Algoritmo de recuento Borda*
 Este método implementa la funcionalidad del algoritmo de recuento Borda para el módulo de postprocesado. Le pasamos como parámetros las opciones, con el número de votos obtenidos para cada una. Dicho algoritmo no se usa para el reparto de escaños, sino para un procesado de los votos recogidos. Este recuento puede ser compatible a los diferentes algoritmos de repartos de escaños.
 
 En esta función, primero hacemos una copia de las opciones introducidas, en una variable de nombre ‘res’.
@@ -102,7 +102,7 @@ Este algoritmo lo hemos realizado como complemento a los algoritmos D’Hont e I
 Para todos estos test, primero definimos el tipo de la votación, que en este caso será ‘DHONTBORDA’ o ‘IMPERIALIBORDA’. Luego definimos las opciones existentes, con los diferentes valores de ‘votes’ escogidos (que serán listas), y definimos el número de escaños a repartir.
 Después, se especificarán los resultados esperados, y por último se comprobará que la respuesta sea 200 OK y que el resultado sea el esperado.
 
-**Imperiali**
+*Imperiali*
 Este método implementa la funcionalidad del algoritmo Imperiali para el módulo de postprocesado. Le pasamos como parámetros las opciones, con el número de votos obtenidos para cada una, y el número de escaños a asignar entre todas las opciones.
 
 En esta función, creamos una variable ‘votosTotales’ de valor 0. Recorremos las opciones pasadas como parámetro, y para cada una de ellas sumamos a la variable ‘votosTotales’ el valor de su atributo ‘votes’.
