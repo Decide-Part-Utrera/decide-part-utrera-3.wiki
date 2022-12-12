@@ -78,6 +78,7 @@ Para todos estos test, primero definimos el tipo de la votación, que en este ca
 Después, se especificarán los resultados esperados, y por último se comprobará que la respuesta sea 200 OK y que el resultado sea el esperado.
 
 **Algoritmo de recuento Borda**
+
 Este método implementa la funcionalidad del algoritmo de recuento Borda para el módulo de postprocesado. Le pasamos como parámetros las opciones, con el número de votos obtenidos para cada una. Dicho algoritmo no se usa para el reparto de escaños, sino para un procesado de los votos recogidos. Este recuento puede ser compatible a los diferentes algoritmos de repartos de escaños.
 
 En esta función, primero hacemos una copia de las opciones introducidas, en una variable de nombre ‘res’.
@@ -104,6 +105,7 @@ Para todos estos test, primero definimos el tipo de la votación, que en este ca
 Después, se especificarán los resultados esperados, y por último se comprobará que la respuesta sea 200 OK y que el resultado sea el esperado.
 
 **Imperiali**
+
 Este método implementa la funcionalidad del algoritmo Imperiali para el módulo de postprocesado. Le pasamos como parámetros las opciones, con el número de votos obtenidos para cada una, y el número de escaños a asignar entre todas las opciones.
 
 En esta función, creamos una variable ‘votosTotales’ de valor 0. Recorremos las opciones pasadas como parámetro, y para cada una de ellas sumamos a la variable ‘votosTotales’ el valor de su atributo ‘votes’.
