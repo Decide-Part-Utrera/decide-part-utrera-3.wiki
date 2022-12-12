@@ -6,7 +6,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Cano Gómez, Carlos](https://github.com/carloscg00) | hh | XX | YY | ZZ | II | Descripción breve 
 [Martín Núñez, Ángel](https://github.com/angmarnun1) | hh | XX | YY | ZZ | II | Descripción breve
-[Pastor Fernández, Ginés](https://github.com/Ginpasfer) | hh | XX | YY | ZZ | II | Descripción breve
+[Pastor Fernández, Ginés](https://github.com/Ginpasfer) | hh | XX | YY | ZZ | II | Implementación de la funcionalidad Ley Dhont y método Imperiali, así como sus pruebas correspondientes.
 
 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
