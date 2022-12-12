@@ -77,7 +77,7 @@ Hemos realizado 5 test relacionados a este algoritmo, para comprobar diferentes 
 Para todos estos test, primero definimos el tipo de la votación, que en este caso será ‘DHONT’. Luego definimos las opciones existentes, con los diferentes valores de ‘votes’ escogidos, y definimos el número de escaños a repartir.
 Después, se especificarán los resultados esperados, y por último se comprobará que la respuesta sea 200 OK y que el resultado sea el esperado.
 
-*Algoritmo de recuento Borda*
+**Algoritmo de recuento Borda**
 Este método implementa la funcionalidad del algoritmo de recuento Borda para el módulo de postprocesado. Le pasamos como parámetros las opciones, con el número de votos obtenidos para cada una. Dicho algoritmo no se usa para el reparto de escaños, sino para un procesado de los votos recogidos. Este recuento puede ser compatible a los diferentes algoritmos de repartos de escaños.
 
 En esta función, primero hacemos una copia de las opciones introducidas, en una variable de nombre ‘res’.
@@ -103,7 +103,7 @@ Este algoritmo lo hemos realizado como complemento a los algoritmos D’Hont e I
 Para todos estos test, primero definimos el tipo de la votación, que en este caso será ‘DHONTBORDA’ o ‘IMPERIALIBORDA’. Luego definimos las opciones existentes, con los diferentes valores de ‘votes’ escogidos (que serán listas), y definimos el número de escaños a repartir.
 Después, se especificarán los resultados esperados, y por último se comprobará que la respuesta sea 200 OK y que el resultado sea el esperado.
 
-*Imperiali*
+**Imperiali**
 Este método implementa la funcionalidad del algoritmo Imperiali para el módulo de postprocesado. Le pasamos como parámetros las opciones, con el número de votos obtenidos para cada una, y el número de escaños a asignar entre todas las opciones.
 
 En esta función, creamos una variable ‘votosTotales’ de valor 0. Recorremos las opciones pasadas como parámetro, y para cada una de ellas sumamos a la variable ‘votosTotales’ el valor de su atributo ‘votes’.
