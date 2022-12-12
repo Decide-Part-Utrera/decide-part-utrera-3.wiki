@@ -104,9 +104,14 @@ Para desplegar el proyecto correctamente es necesario utilizar un sistema operat
 `./manage.py makemigrations`  
 `./manage.py migrate`  
 
-7. Por ultimo, creamos un super usuario para permitir el incio de sesión en el apartado de administrador:  
+7. Creamos un super usuario para permitir el incio de sesión en el apartado de administrador:  
 `./manage.py createsuperuser`  
 
+8. Editamos local_settings.py con los datos utilizados para la creacion de postgres. Por ejemplo:
+![archivo local_settings.py de ejemplo](https://ibb.co/BGkvK7g)
+
+9. Corremos el proyecto para comprobar que todo ha funcionado:
+`./manage.py runserver`
 
 ### Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
