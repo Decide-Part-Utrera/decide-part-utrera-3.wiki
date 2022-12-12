@@ -55,6 +55,7 @@ Además de las herramientas ya mencionadas, se han utilizado otras que facilitar
 
 * **Codacy/SonarCloud**: es una plataforma que se utiliza para qrealizar análisis automáticos del código de nuestros programas. Su uso ha ayudado al cumplimiento de buenas prácticas y a no aumentar la deuda técnica del proyecto.
 * **LiveShare**: es una extensión de Visual Studio Code que permite trabajar varias personas al mismo tiempo sobre la misma rama y compartiendo una única consola. Aunque mayoritariamente se ha trabajado individualmente, su uso ha evitado la aparición de incompatibilidades varias veces.
+* **GitFame**: es una herramienta utilizada para llevar un recuento de las contribuciones de cada uno de los colaboradores en Git. Gracias a su comando, desde la propia consola del IDE se puede comprobar cuantas líneas de código y cuantos commits (entre otras cosas) ha realizado cada participante. Su uso, por tanto, ha ayudado a conocer cual iba siendo el progreso de cada uno de los miembros del grupo.
 * **Clockify**: es una herramienta que permite medir el tiempo dedicado a cada tarea. Su uso ha permitido llevar un control de las horas invertidas en el proyecto de cada uno de los miembros y, por tanto, un seguimiento de que todos los participantes trabajaran por igual.  
 
 Para la implementación de las funcionalidades añadidas, hemos seguido los siguientes pasos:  
