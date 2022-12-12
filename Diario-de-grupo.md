@@ -1,5 +1,4 @@
-# Nombre del proyecto
-decide-part-utrera-3
+# decide-part-utrera-3
 * grupo 1
 * Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración
