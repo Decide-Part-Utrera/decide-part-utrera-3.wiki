@@ -54,7 +54,8 @@ Para que estas mejoras se reflejaran visualmente en la aplicación desplegada, t
 
 Para ello, se ha modificado el modelo Voting dentro del archivo models.py para que se pueda introducir el número de escaños que queremos incluir a la votación, además de un campo para la selección del tipo deseado.
 
-*Ley d’Hont*
+**Ley d’Hont**
+
 Este método implementa la funcionalidad de la ley d’Hont para el módulo de postprocesado. Le pasamos como parámetros las opciones, con el número de votos obtenidos para cada una, y el número de escaños a asignar entre todas las opciones.
 
 En esta función, primero recorremos cada una de las opciones pasadas como parámetro, para asignarle el valor 0 a su atributo ‘postproc’.
