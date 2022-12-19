@@ -241,7 +241,7 @@ En primer lugar se realiza una reunión para proponer el cambio (también podrí
 4. Se realiza el cambio correspondiente en la rama y se realiza git commit -a  se le añade un mensaje que describa el cambio. Este debe ser en imperativo.  
 
 5. Realizamos git push para subir los cambios al remoto y abrimos una pull request que se le debe asignar a dos personas para que la revisen. Se pasa la issue en el tablero Kambam a In review.  
-![pull request aceptada](https://ibb.co/hyBnCgy)  
+![pull request aceptada](https://ibb.co/hyBnCgy.png)  
 
 6. Una vez aceptada se moverá esta a Done y se cerrará la issue.  
 ![tarea cerrada](https://ibb.co/4s48yfw)
