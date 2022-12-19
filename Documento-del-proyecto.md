@@ -245,6 +245,7 @@ En primer lugar se realiza una reunión para proponer el cambio (también podrí
 
 6. Una vez aceptada se moverá esta a Done y se cerrará la issue.  
 ![tarea cerrada](https://ibb.co/4s48yfw)
+![arwdikaklj](https://ibb.co/QKmp6MH)
 
 ### Conclusiones y trabajo futuro
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
