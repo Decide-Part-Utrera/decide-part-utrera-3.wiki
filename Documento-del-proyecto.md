@@ -228,8 +228,23 @@ Para desplegar el proyecto correctamente es necesario utilizar un sistema operat
 `./manage.py runserver`
 
 ### Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
-  
+En primer lugar se realiza una reunión para proponer el cambio (también podría darse el visto bueno de forma más ágil por mensajería instantánea). Una vez se tenga el visto bueno, se empieza el proceso de cambio:
+1. En primer lugar se crea una Issue, se pone un título que describa la propuesta y se marca con la etiqueta y milestone correspondiente.   
+![issue](https://ibb.co/qs3BLgg)  
+
+2. Una vez hecho esto, se añade al tablero Kanban, donde se hará un seguimiento de ella. En principio se pone en To do. Una vez la tarea pase a ser realizada se traslada a In progress y se crea la rama correspondiente de la siguiente forma: task-0XX-nombre-de-la-tarea.   
+![tablero kambam](https://ibb.co/C9gWR3P)
+
+3. Teniendo lista la rama, clonamos el repositorio con git clone y con git branch y el nombre de la rama cambiamos a ella.   
+![cambio de rama](https://ibb.co/WP7tTWw)  
+
+4. Se realiza el cambio correspondiente en la rama y se realiza git commit -a  se le añade un mensaje que describa el cambio. Este debe ser en imperativo.  
+
+5. Realizamos git push para subir los cambios al remoto y abrimos una pull request que se le debe asignar a dos personas para que la revisen. Se pasa la issue en el tablero Kambam a In review.  
+![pull request aceptada](https://ibb.co/hyBnCgy)  
+
+6. Una vez aceptada se moverá esta a Done y se cerrará la issue.  
+![tarea cerrada](https://ibb.co/4s48yfw)
 
 ### Conclusiones y trabajo futuro
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
