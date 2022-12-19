@@ -34,7 +34,37 @@
 * Asistentes:
   * Cano Gómez, Carlos
   * Martín Núñez, Ángel
+  * Mendoza Matos, Sergio Eduardo
   * Pastor Fernández, Ginés
 * Acuerdos tomados:
-  * Acuerdo 2022-02-01: ........
+  * Acuerdo 2022-02-01: Revisión previa al M1
+
+## ACTA 2022-03
+* Asistentes:
+  * Cano Gómez, Carlos
+  * Martín Núñez, Ángel
+  * Mendoza Matos, Sergio Eduardo
+  * Pastor Fernández, Ginés
+* Acuerdos tomados:
+  * Acuerdo 2022-03-01: Realizada la pólitica de ramas
+  * Acuerdo 2022-03-02: Realizada la política de commits
+  * Acuerdo 2022-03-03: Gestión de tareas con tablero kanban
+
+## ACTA 2022-04
+* Asistentes:
+  * Cano Gómez, Carlos
+  * Martín Núñez, Ángel
+  * Mendoza Matos, Sergio Eduardo
+  * Pastor Fernández, Ginés
+* Acuerdos tomados:
+  * Acuerdo 2022-04-01: Reparto de la wiki
+
+## ACTA 2022-05
+* Asistentes:
+  * Cano Gómez, Carlos
+  * Martín Núñez, Ángel
+  * Mendoza Matos, Sergio Eduardo
+  * Pastor Fernández, Ginés
+* Acuerdos tomados:
+  * Acuerdo 2022-05-01: Seguimiento del M3
   
