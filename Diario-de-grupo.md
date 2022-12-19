@@ -10,11 +10,11 @@
 
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: XX
-* Total de reuniones presenciales: XX
-* Total de reuniones virtuales: XX
-* Total de tiempo empleado en reuniones presenciales: hh
-* Total de tiempo empleado en reuniones virtuales: hh
+* Total de reuniones: 5
+* Total de reuniones presenciales: 3
+* Total de reuniones virtuales: 2
+* Total de tiempo empleado en reuniones presenciales: 10h
+* Total de tiempo empleado en reuniones virtuales: 5h
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2022-01
