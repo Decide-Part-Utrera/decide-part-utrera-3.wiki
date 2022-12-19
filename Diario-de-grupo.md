@@ -66,5 +66,13 @@
   * Mendoza Matos, Sergio Eduardo
   * Pastor Fernández, Ginés
 * Acuerdos tomados:
-  * Acuerdo 2022-05-01: Seguimiento del M3
+  * Acuerdo 2022-05-01: Seguimiento del M3  
+
+
+## Registro de incidencias  
+| Incidencia | Descripción |
+| ------------- | ------------- |
+| Marcha de dos miembros del equipo | Dos miembros del equipo se marchan a mitad de noviembre. Uno de ellos abandonó la asignatura, mientras que el otro aprobó la convocatoria de noviembre. De esta forma, el equipo se quedó con tan solo cuatro integrantes y tuvo que reestructurar el calendario y las tareas|
+| Ausencia en el M2 | Tras la marcha de los miembros, no se reestructuraron las tareas, por lo que perdimos el segundo milestone. Tan solo uno de los miembros asistió y sin ninguna tarea en funcionamiento. Tras esto, el equipo intentó retornar al trabajo |
+
   
