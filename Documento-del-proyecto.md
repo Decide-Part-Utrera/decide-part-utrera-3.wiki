@@ -175,7 +175,7 @@ Además de las herramientas ya mencionadas, se han utilizado otras que facilitar
 Para la implementación de las funcionalidades añadidas, hemos seguido los siguientes pasos:  
 1. Se crea la issue en GitHub. Se añade la label, el proyecto y la milestone correspondiente y se le añade a la persona encargada.
 2. Cuando la persona asignada se disponga a trabajar en la tarea, debe crear la rama tal y como se ha descrito anteriormente y mover en el tablero kanban la tarea a In Progress. 
-3. Una vez finalizada la tarea o si el desarrollador ve conveniente subir cualquier cambio, el integrante debe hacer un pusho de los commits a su rama y realizar una pull request a la rama develop.
+3. Una vez finalizada la tarea o si el desarrollador ve conveniente subir cualquier cambio, el integrante debe hacer un push de los commits a su rama y realizar una pull request a la rama develop.
 4. Dos integrantes diferentes al autor deben revisar la pull request y este, o el propio autor con el visto bueno del revisor, hacer el merge hacia la rama develop.
 5. Tras esto, el desarrollador debe mover su tarea a Done y cerrar la issue.
 
