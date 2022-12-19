@@ -159,9 +159,11 @@ La estructura tomada para el desarrollo consiste en un fork desde el repositorio
 
 Para comunicarnos, tanto dentro de un mismo grupo, como entre los diferentes grupos, se han utilizado las herramientas WhatsApp y Discord, dos aplicaciones que todos los integrantes del proyecto conocían a la perfección y que, por tanto, han agilizado los procesos de comunicación.  
 
-En cuanto la estructura de commits, los grupos se pusieron de acuerdo entre ellos para mantener una línea similar. En nuestro caso, se ha utilizado un titulo con el nombre de la tarea para que el resto de miembros del grupo conocieran fácilmente que encontrarían en dicho commit. Por otro lado, en otro de los grupos, además del título, han desarrollado una breve descripción.  
+Por otro lado, para gestionar las ramas, hemos seguido un modelo en el que hemos tenido en cuenta el nombre de la issue. Este ha sido el siguiente: task-0XX-nombre-de-la-tarea. En un principio solo se estaba utilizando el nombre de la tarea, pero posteriormente se editó de esta forma para agilizar la comunicación entre los miembros. 
 
-Así mismo, los grupos han contado con la Wiki de GitHub para realizar la documentación. Para ello, todos han seguido unas plantillas proporcionadas en la que se debía incluir una portada que agilizara el reconocimiento del equipo, el documento del proyecto que debía explicar, entre otras cosas, las funcionalidades al detalle, el proceso de desarrollo y el entorno preparado, y un diario de equipo donde se iban detallando las actas realizadas.  
+En cuanto la estructura de commits, los grupos se pusieron de acuerdo entre ellos para mantener una línea similar. En nuestro caso, al principio se utilizó un titulo con el nombre de la tarea para que el resto de miembros del grupo conocieran fácilmente que encontrarían en dicho commit. Sin embargo, se sustituyó por un título que describiera el cambio, siendo este escrito en imperativo para seguir con las buenas prácticas. No obstante, cuando un cambio es muy pequeño y es totalmente controlado (cambiar una versión en el requirements.txt o incluir un archivo yml que sabemos que esta libre de fallos) hemos permitido que se pueda realizar un commit directamente a master como un pequeño hot-fix para no crear demasiadas ramas innecesarias. Sabemos que no es para nada una buena práctica y, por tanto, hemos evitado realizar este tipo de actos.
+
+Así mismo, los grupos han contado con la Wiki de GitHub para realizar la documentación. Para ello, todos han seguido unas plantillas proporcionadas en la que se debía incluir una portada que agilizara el reconocimiento del equipo, el documento del proyecto que debía explicar, entre otras cosas, las funcionalidades al detalle, el proceso de desarrollo y el entorno preparado, y un diario de equipo donde se iban detallando las actas realizadas. Además, a este último se le ha añadido un registro de incidencias.  
 
 Además de las herramientas ya mencionadas, se han utilizado otras que facilitaran el seguimiento y desarrollo del proyecto, quedando la mayoría de estas en común con el resto de grupos:  
 
@@ -171,10 +173,10 @@ Además de las herramientas ya mencionadas, se han utilizado otras que facilitar
 * **Clockify**: es una herramienta que permite medir el tiempo dedicado a cada tarea. Su uso ha permitido llevar un control de las horas invertidas en el proyecto de cada uno de los miembros y, por tanto, un seguimiento de que todos los participantes trabajaran por igual.  
 
 Para la implementación de las funcionalidades añadidas, hemos seguido los siguientes pasos:  
-1. Se crea la issue en GitHub y se le añade a la persona correspondiente.
-2. Una vez la persona asignada se ponga a trabajar en la tarea, debe crear la rama y mover en el tablero kanban la tarea a In Progress. 
-3. Una vez finalizada la tarea, el integrante debe subir los commits a su rama y realizar una pull request a la rama develop.
-4. Un integrante diferente al autor debe revisar la pull request y este, o el propio autor con el visto bueno del revisor, hacer el merge hacia la rama develop.
+1. Se crea la issue en GitHub. Se añade la label, el proyecto y la milestone correspondiente y se le añade a la persona encargada.
+2. Cuando la persona asignada se disponga a trabajar en la tarea, debe crear la rama tal y como se ha descrito anteriormente y mover en el tablero kanban la tarea a In Progress. 
+3. Una vez finalizada la tarea o si el desarrollador ve conveniente subir cualquier cambio, el integrante debe hacer un pusho de los commits a su rama y realizar una pull request a la rama develop.
+4. Dos integrantes diferentes al autor deben revisar la pull request y este, o el propio autor con el visto bueno del revisor, hacer el merge hacia la rama develop.
 5. Tras esto, el desarrollador debe mover su tarea a Done y cerrar la issue.
 
 
