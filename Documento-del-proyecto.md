@@ -233,15 +233,15 @@ En primer lugar se realiza una reunión para proponer el cambio (también podrí
 ![issue](https://ibb.co/qs3BLgg)  
 
 2. Una vez hecho esto, se añade al tablero Kanban, donde se hará un seguimiento de ella. En principio se pone en To do. Una vez la tarea pase a ser realizada se traslada a In progress y se crea la rama correspondiente de la siguiente forma: task-0XX-nombre-de-la-tarea.   
-![tablero kambam](https://ibb.co/C9gWR3P)
+![tablero kanban](https://ibb.co/C9gWR3P)
 
 3. Teniendo lista la rama, clonamos el repositorio con git clone y con git branch y el nombre de la rama cambiamos a ella.   
 ![cambio de rama](https://ibb.co/WP7tTWw)  
 
 4. Se realiza el cambio correspondiente en la rama y se realiza git commit -a  se le añade un mensaje que describa el cambio. Este debe ser en imperativo.  
 
-5. Realizamos git push para subir los cambios al remoto y abrimos una pull request que se le debe asignar a dos personas para que la revisen. Se pasa la issue en el tablero Kambam a In review.  
-![pull request aceptada](https://ibb.co/hyBnCgy.png)  
+5. Realizamos git push para subir los cambios al remoto y abrimos una pull request que se le debe asignar a dos personas para que la revisen. Se pasa la issue en el tablero Kanban a In review.  
+![pull request aceptada](https://ibb.co/hyBnCgy-EGC-5.png)  
 
 6. Una vez aceptada se moverá esta a Done y se cerrará la issue.  
 ![tarea cerrada](https://ibb.co/4s48yfw)
