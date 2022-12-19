@@ -72,9 +72,9 @@
 ## Registro de incidencias  
 | Incidencia | Descripción |
 | ------------- | ------------- |
-| Marcha de dos miembros del equipo | Dos miembros del equipo se marchan a mitad de noviembre. Uno de ellos abandonó la asignatura, mientras que el otro aprobó la convocatoria de noviembre. De esta forma, el equipo se quedó con tan solo cuatro integrantes y tuvo que reestructurar el calendario y las tareas|
-| Ausencia en el M2 | Tras la marcha de los miembros, no se reestructuraron las tareas, por lo que perdimos el segundo milestone. Tan solo uno de los miembros asistió y sin ninguna tarea en funcionamiento. Tras esto, el equipo intentó retornar al trabajo |
+| Marcha de dos miembros del equipo | Dos miembros del equipo se marchan a mitad de noviembre. Uno de ellos abandonó la asignatura, mientras que el otro aprobó la convocatoria de noviembre. De esta forma, el equipo se quedó con tan solo cuatro integrantes y tuvo que reestructurar el calendario y las tareas. |
+| Ausencia en el M2 | Tras la marcha de los miembros, no se reestructuraron las tareas, por lo que perdimos el segundo milestone. Tan solo uno de los miembros asistió y sin ninguna tarea en funcionamiento. Tras esto, el equipo intentó retornar al trabajo. |
 | Errores en los primeros commits | Cuando el equipo quiso reaccionar, trabajó a marchas forzadas, lo que provocó fallos en los primeros commits y gestión de ramas. Esto se subsanó al poco tiempo cuando la carga de trabajo era menos elevada. Igualmente, se intentaron corregir en la medida de lo posible los fallos anteriores, para lo cual se cambiarón algunos nombres de ramas. |
-| Formulario no completado | El equipo pensaba que la entrega era el mismo día de la práctica. Asume cualquier tipo de penalización por no haber revisado la documentación, pero agradecería que se le corrijiera el trabajo |
+| Formulario no completado | El equipo pensaba que la entrega era el mismo día de la práctica. Asume cualquier tipo de penalización por no haber revisado la documentación, pero agradecería que se le corrijiera el trabajo. |
 
   
