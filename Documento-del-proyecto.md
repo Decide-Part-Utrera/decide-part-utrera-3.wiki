@@ -108,48 +108,15 @@ Después, se especificarán los resultados esperados, y por último se comprobar
 
 **Imperiali**
 
-Este método implementa la funcionalidad del algoritmo Imperiali para el módulo de postprocesado. Le pasamos como parámetros las opciones, con el número de votos obtenidos para cada una, y el número de escaños a asignar entre todas las opciones.
+Couta Imperiali: El primer paso en este algoritmo es definir las variables iniciales, que nos ayudarán a resolver el algoritmo, entre ellos las siguientes variables: ‘res’ para ir construtendo la respuesta final, ‘escanos_cociente’ para ir calculando los cocientes de los escaños, un arreglo vació ‘residuos’ donde guardaremos los escaños residuos para la segunda vulelta y algunos contadores.
 
-En esta función, creamos una variable ‘votosTotales’ de valor 0. Recorremos las opciones pasadas como parámetro, y para cada una de ellas sumamos a la variable ‘votosTotales’ el valor de su atributo ‘votes’.
+Lo primero que hace el algoritmo es verificar que el numero de escaños y que el número de votos sea mayor a cero. Si esta condición se cumple entonces podemos empezar con el algoritmo. Si no, el algoritmo les asigna a todos cero escaños y regresa el resultado.
 
-Si la variable ‘votosTotales’ es mayor que 0, y el valor del parámetro ‘numEscanos’ es mayor que 0, y si ‘votosTotales’ es mayor que ‘numEscanos’ + 2, crearemos una variable ‘q’ cuyo valor será el redondeo sin decimales de la división de ‘votosTotales’ entre ‘numEscanos’ + 2.
-Crearemos una variable ‘escanosAsig’ de valor 0.
-Recorreremos las opciones, y para cada una de ellas:
--	Crearemos una variable ‘escanosSuelo’, que será la parte entera de la división del atributo ‘votes’ de la opción que estamos recorriendo, entre la variable ‘q’.
--	Actualizaremos la opción recorrida, asignándole el valor de la variable ‘escanosSuelo’ al atributo ‘postProc’.
--	Sumaremos el valor del atributo ‘postProc’ a la variable ‘escanosAsig’
+El primer paso después es ir por cada opción y calcular su cociente ‘q’ con la siguiente fórmula: q = m/n+2 donde ‘m’ es el número de votos válidos y n el número de escaños a repartir.
 
-Luego, mientras la variable ‘escanosAsig’ sea menor que ‘numEscanos’:
--	Recorreremos las opciones, y para cada una la actualizaremos dándole a su atributo ‘escanosRes’ el valor del atributo ‘votes’ menos el resultado de la multiplicación entre la variable ‘q’ y el atributo ‘postproc’.
--	Ordenaremos las opciones en orden descendente según el atributo ‘escanosRes’.
--	Crearemos una variable ‘opcionMasVotosResiduo’, cuyo valor será el primer elemento de la variable ‘options’, y actualizaremos su valor ‘postproc’ sumándole 1.
--	Sumaremos una unidad a la variable ‘escanosAsig’.
--	Para cada una de las opciones, borraremos el atributo ‘escanosRes’.
-Ordenaremos la variable ‘options’ según el atributo ‘postproc’.
+Una vez calculada la lista de cocientes, comienza un proceso iterativo donde empieza a recorrer de nuevo todas las opciones votadas y les asigna un número de escaños en función a su cantidad de votaciones y el cociente previamente definido.
 
-En el caso de que ‘votosTotales’ no hubiera sido mayor que ‘numEscanos’ + 2, entonces crearíamos una variable ‘escanos AsigQ’, de valor 0.
-Luego, para cada una de las opciones:
--	Crearemos una variable escanosQ, que será la parte entera de la división de ‘numEscanos’ entre el número de opciones.
--	Actualizaremos el atributo ‘postproc’ de la opción, dándole como valor ‘escanosQ’.
--	Le sumaremos a la variable ‘escanosAsigQ’ el valor del atributo ‘postproc’.
-
-Si ‘escanosAsig’ fuera menor que ‘numEscanos’, entonces:
--	Recorreremos las opciones, ordenándolas en orden decreciente según el atributo ‘votes’.
--	Actualizaremos el atributo ‘postproc’ de la primera opción, sumándole 1.
-
-Fuera de dicho bucle if, devolveríamos como respuesta la variable ‘options’.
-
-En el caso de que ‘votosTotales’ no hubiese sido mayor que 0, o lo mismo con ‘numEscanos’, para cada una de las opciones hubiésemos puesto su atributo ‘postproc’ a valor 0, y habríamos devuelto como respuesta la variable ‘options’.
-
-A este método le llamamos cuando elegimos el valor ‘IMPERIALI’ como tipo de la votación.
-
-Hemos realizado 3 test relacionados a este algoritmo, para comprobar diferentes situaciones de votos:
--	Con un número de votos aleatorio para cada opción
--	Con mismo número de votos para todas las opciones
--	Sin escaños
-
-Para todos estos test, primero definimos el tipo de la votación, que en este caso será ‘IMPERIALI’. Luego definimos las opciones existentes, con los diferentes valores de ‘votes’ escogidos, y definimos el número de escaños a repartir.
-Después, se especificarán los resultados esperados, y por último se comprobará que la respuesta sea 200 OK y que el resultado sea el esperado.
+Una vez que este proceso termina, el algoritmo recalcula los escaños sobrantes, los ordena y vuelve a repartir los escaños. Y finalmente se encarga de preparar todos estos datos para retornar la información ya con los escaños seleccionadas.
 
 **Cociente Hare**
 Para este algoritmo se creó una nueva función que recibe como parametros que recibe como parametros el número de todos votos optenidos en cada una de las opciones y el número de escaños a repetir.
