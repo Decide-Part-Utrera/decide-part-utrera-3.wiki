@@ -34,6 +34,9 @@ La labor de nuestro equipo consiste en ofrecer funcionalidades relacionadas al p
 
 * **Recuento Borda**: En el recuento de Borda, cada papeleta asigna una puntuación a cada candidato, dependiendo de la posición que tengan en el orden de preferencias de esa papeleta, por lo que, mientras más preferente, más puntos. Por ejemplo, si hay un número m de candidatos, el primer candidato en el orden recibe m-1 puntos, el segundo m-2 puntos, así sucesivamente hasta que el último candidato en el orden recibe cero puntos. Cada papeleta genera una puntuación, y luego todas esas puntuaciones son sumadas para obtener la puntuación final de cada candidato.
 
+* **Cociente Hare**: La cuota Hare o cociente Hare es una fórmula utilizada en algunas formas del sistema de Voto Único Transferible (STV) y el método de mayor resto de representación proporcional de listas de partidos. En estos sistemas de votación, la cuota es el número mínimo de votos necesarios para que un partido o candidato obtenga un escaño, y la cuota Hare es el número total de votos dividido por el número de escaños.
+
+* **Cociente Droop**: El cociente o cuota Droop es la cuota más utilizada en las elecciones celebradas bajo el sistema de voto único transferible (STV). También se usa a veces en elecciones celebradas bajo el método de mayor resto de representación proporcional de lista de partidos (RP de lista). En una elección de STV, la cuota es el número mínimo de votos que debe recibir un candidato para ser elegido. Todos los votos que recibe un candidato por encima de la cuota se transfieren a otro candidato.
 
 ### Descripción del sistema 
 El subsitema realizado por los componentes de nuestro equipo de trabajo se enfoca en el módulo de postprocesado, encargado de recibir la información obtenida del módulo voting, postprocesarla (como su nombre indica) y pasarla al módulo de visualización.
