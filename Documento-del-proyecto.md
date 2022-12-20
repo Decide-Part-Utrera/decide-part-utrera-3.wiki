@@ -3,10 +3,10 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Cano Gómez, Carlos](https://github.com/carloscg00) | hh | XX | YY | ZZ | II | Implementación de la funcionalidad recuento Borda, así como sus pruebas correspondientes. 
-[Martín Núñez, Ángel](https://github.com/angmarnun1) | hh | XX | YY | ZZ | II | Implentación de la funcionalidad de votaciones con varias preguntas y sus respectivos tests.
-[Mendoza Matos, Sergio Eduardo](https://github.com/sergiomdza) | hh | XX | YY | ZZ | II | Descripción breve
-[Pastor Fernández, Ginés](https://github.com/Ginpasfer) | hh | XX | YY | ZZ | II | Implementación de la funcionalidad Ley Dhont y método Imperiali, así como sus pruebas correspondientes.
+[Cano Gómez, Carlos](https://github.com/carloscg00) | hh | 14 | 413 | 8 | 3 | Implementación de la funcionalidad recuento Borda, así como sus pruebas correspondientes. 
+[Martín Núñez, Ángel](https://github.com/angmarnun1) | hh | 7 | 266 | 6 | 4 | Implentación de la funcionalidad de votaciones con varias preguntas y sus respectivos tests.
+[Mendoza Matos, Sergio Eduardo](https://github.com/sergiomdza) | hh | 6 | 98 | 6 | 4 | Descripción breve
+[Pastor Fernández, Ginés](https://github.com/Ginpasfer) | hh | 42 | 388 | 8 | 4 | Implementación de la funcionalidad Ley Dhont y método Imperiali, así como sus pruebas correspondientes.
 
 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
