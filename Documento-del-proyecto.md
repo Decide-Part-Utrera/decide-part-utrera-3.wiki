@@ -234,4 +234,24 @@ En primer lugar se realiza una reunión para proponer el cambio (también podrí
 
 
 ### Conclusiones y trabajo futuro
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+Tras la finalización del proyecto hemos generado una serie de conclusiones sobre el proceso y los resultados finales que nos gustaría resumir en los siguientes puntos:
+
+En un principio, no se generó un plan de incidencias tan sólido cómo para poder manejar los problemas que eventualmente enfrentamos con el desistimiento de una tercera parte del equipo. Esta fue una incidencia que desestabilizó bastante al equipo y que no fue manejado de la manera más óptima posible. Pues las tareas se desorganizaron y el equipo se desmotivó, lo que ocasionó un efecto dominó que acbó con toda la estrategia planteada en un principio. Y tuvo consecuencias fuertes para el equipo cómo que no pudieramos entregar algo sólido y presentable en el M2, cómo que el resto de equipos no quisieran integrar con nosotros por la falta de tiempo.
+
+Es cierto que uno de los aspectos más importantes a mejorar es la comunicación, tanto del entorno de trabajo interno (entre los miembros del equipo), cómo con la comunicación exterior. Pues bien es cierto que una mejor coordinación con el resto de equipos nos pudo haber ayudado muchísimo en el manejo de la incidencia previamente mencionada y en la ejecución del proyecto. 
+
+Uno de los aspectos que atrasó igual el desarrollo del proyecto era la falta total de experiencia con las tecnologías involuctadas. Pues se tuvo que invertir bastante tiempo y hacer un esfuerzo muy grande para que todos nos familiarizáramos con el framework de Django y pudieramos movernos libremente por la aplicación.
+
+En este proyecto se pudo apreciar muchísimo mejor la importancia de las herramientas y las estrategias involucradas en la elaboración de un proyecto grande. Por que pudimos observar que seguir una buena estrategia facilita mucho la organización del equipo, la asignación de tareas e incluso la elaboración y seguimiento de las mismas. Estrategias que nos sirven a todos para mantenernos en sincronía y que nos evita probelmas al ser varios los que estamos trabajando en un proyecto.
+
+En esta ocasión pudimos sacarle mucho provecho a herramientas que habíamos utilizado con anterioridad pero que en esta ocasión demostraron ser especialmente útiles e increíblemente necesarias. Especialmente Github, que ofrece una inmensa variedad de opciones de organización y seguimiento de las tareas de desarrollo, cosa que mejoró la comunicación del equipo. Sin mencionar la importancia de herramientas como Codacy, Selenium y SonarCloud que son especialmente útiles por su habilidad de automatizar las pruebas, los reportes y por aumentar considerablemente la calidad de las aplicaciones con un esfuerzo relativamente ligero.
+
+Creemos que este proyecto ha sido una buena oportunidad para adentrarnos mucho más en el contexto real de cómo sería llevar a cabo un proyecto tan grande, con múltiples equipos, múltiples cambios y múltiples apartados dentro de la misma. 
+
+De acuerdo a las nuevas funcionalidades implementadas y a lo que nosotros mismos estuvimos viendo durante el proyecto, creemos tener algunas propuestas para la mejora de la aplicación a futuro:
+
+- Permitir de que una votación pueda tener mútiples preguntas
+- Permitir organizar las preguntas en cierto Orden
+- Mejorar el sistema de autentificación para que no se tengan que crear múltiples usuarios, pero que se pueda votar con un toker único. 
+ 
+Finalmente, queremos añadir que la realización del proyecto aporta mucha formación a todos los miembros involucrados en su realización y que está acorde al contenido de la asignatura. Aunque el equipo tuvo que hacer frente a tantos problemas que a veces sentíamos que nos sobrepasaban, creemos que todos y cada uno de nosotros tiene se lleva una muy valiosa lección de lo sucedido en este proyecto. Lo cual nos ha hecho aprender a lidiar con este mismo iipo de problemas e incluso organizarnos de tal forma que pudieramos evitar su acontecimiento. Creemos que el desempeño del equipo ha estado a la altura de la exigencia de la asignatura a pesar los problemas internos que tuvimos y en que nos afectaron en múltiples areas. Pues a pesar de las incidencias, el equipo encontró la forma de sobre pasar todos los problemas que tuvimos, aprendimos a evitar y manejar estos inconvencientes y se cumplieron con los requisitos de la asignatura.
