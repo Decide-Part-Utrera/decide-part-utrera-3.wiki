@@ -3,11 +3,11 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Cano Gómez, Carlos](https://github.com/carloscg00) | 68 | 14 | 413 | 8 | 3 | Implementación de la funcionalidad recuento Borda, así como sus pruebas correspondientes. 
-[Martín Núñez, Ángel](https://github.com/angmarnun1) | 65 | 7 | 266 | 6 | 4 | Implentación de la funcionalidad de votaciones con varias preguntas y sus respectivos tests.
-[Mendoza Matos, Sergio Eduardo](https://github.com/sergiomdza) | 62 | 7 | 251 | 6 | 4 | Implementación de la funcionalidad de Droop y Hare con sus correspondientes test
-[Pastor Fernández, Ginés](https://github.com/Ginpasfer) | 71 | 42 | 388 | 8 | 4 | Implementación de la funcionalidad Ley Dhont y método Imperiali, así como sus pruebas correspondientes.
-**TOTAL** | 266 | 70 | 1318 | 28 | 15 | -
+[Cano Gómez, Carlos](https://github.com/carloscg00) | hh | 14 | 413 | 8 | 3 | Implementación de la funcionalidad recuento Borda, así como sus pruebas correspondientes. 
+[Martín Núñez, Ángel](https://github.com/angmarnun1) | hh | 7 | 266 | 6 | 4 | Implentación de la funcionalidad de votaciones con varias preguntas y sus respectivos tests.
+[Mendoza Matos, Sergio Eduardo](https://github.com/sergiomdza) | hh | 6 | 98 | 6 | 4 | Descripción breve
+[Pastor Fernández, Ginés](https://github.com/Ginpasfer) | hh | 42 | 388 | 8 | 4 | Implementación de la funcionalidad Ley Dhont y método Imperiali, así como sus pruebas correspondientes.
+**TOTAL** | tHH  | tXX | tYY | tZZ | tII | -
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
@@ -153,8 +153,14 @@ Para este algoritmo se creó una nueva función que recibe como parametros que r
 
 Esta fórmula es muy utilizada en sistemas de representación proprocional, para calcular el número de voto requeridos para obtener un escaño. Para lograrlo, lo primero que hace es obtener el total de votos válidos y lo guarda en una variable 'm'. Después, le toca calcular el cociente 'q', que resulta de dividir el número de votos válido entre el numero de escaños a repatir.
 
-q\:=\:\frac{m}{n}
-  
+Una vez calculados los valores iniciales, se empieza un proceso iterativo de dos partes donde se asignan los escaños votantes a las opciones con más votos obtenidos en función de la cantidad total de votos y el cociente previamente calculado. Una vez terminado ete proceso, comienza otro proceso para asignar los escaños restantes, para ello, calcula la diferencia entre los votos totales menos el equivalente de votos que fue utilizado para asignar los escaños anteriores entre el cosciente 'q'.
+
+**Cociente Droop**
+Este cociente es una fórmula utilizada en sistemas de representación proporcional que representa el número de votos necesarios para obtener un escaño. Para ello se generó un algoritmo que ejecute los cálculos y asigne a cada opción, un número de escaños.
+
+Este algoritmo primero se encarga de calcular los valores iniciales que son: 'n' - número de escaños, 'm' - número de votos válidos y q - cociente de votos requeridos que se calcula de la siguiente manera q = 1 + (m/n+1) con q aproximado al entero más próximo.
+
+Una vez calculados los valores iniciales, se empieza un proceso iterativo de dos partes donde se asignan los escaños votantes a las opciones con más votos obtenidos en función de la cantidad total de votos y el cociente previamente calculado. Una vez terminado ete proceso, comienza otro proceso para asignar los escaños restantes, para ello, calcula la diferencia entre los votos totales menos el equivalente de votos que fue utilizado para asignar los escaños anteriores entre el cosciente 'q'.
 
 ### Visión global del proceso de desarrollo  
 Para la realización del proyecto, de decidió realizar una integración junto a otros dos grupos. De esta forma, se opta por un proyecto part.  
