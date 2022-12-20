@@ -46,6 +46,8 @@ Los métodos realizados por nuestro equipo se resumen en el siguiente listado:
 -	Implementación del algoritmo de recuento Borda (issue #3)
 -	Implementación del soporte de diferentes tipos de votación (issue #4)
 -	Implementación del algoritmo de Imperiali (issue #7)
+-       Implementación del algoritmo de Hare (issue #33)
+-       Implementación del algoritmo de Droop (issue #34)
 
 Para que estas mejoras se reflejaran visualmente en la aplicación desplegada, tuvimos que realizar los siguientes cambios en el subsistema Voting:
 -	Implementación de la introducción del número de escaños deseado para la votación
@@ -148,6 +150,12 @@ Hemos realizado 3 test relacionados a este algoritmo, para comprobar diferentes 
 Para todos estos test, primero definimos el tipo de la votación, que en este caso será ‘IMPERIALI’. Luego definimos las opciones existentes, con los diferentes valores de ‘votes’ escogidos, y definimos el número de escaños a repartir.
 Después, se especificarán los resultados esperados, y por último se comprobará que la respuesta sea 200 OK y que el resultado sea el esperado.
 
+**Cociente Hare**
+Para este algoritmo se creó una nueva función que recibe como parametros que recibe como parametros el número de todos votos optenidos en cada una de las opciones y el número de escaños a repetir.
+
+Esta fórmula es muy utilizada en sistemas de representación proprocional, para calcular el número de voto requeridos para obtener un escaño. Para lograrlo, lo primero que hace es obtener el total de votos válidos y lo guarda en una variable 'm'. Después, le toca calcular el cociente 'q', que resulta de dividir el número de votos válido entre el numero de escaños a repatir.
+
+q\:=\:\frac{m}{n}
   
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
