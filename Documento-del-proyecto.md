@@ -23,7 +23,7 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [decide-part-utrera-2](https://github.com/Decide-Part-Utrera/decide-part-utrera-2): Este subgrupo es el encargado de añadir funcionalidades nuevas al modulo de Censo. 
 * [decide-part-utrera-3](https://github.com/Decide-Part-Utrera/decide-part-utrera-3): Este subgrupo es el encargado de añadir funcionalidades nuevas al modulo de Post-procesado. 
 
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo 
 La labor de nuestro equipo consiste en ofrecer funcionalidades relacionadas al postprocesado de una votación. Mediante el postprocesado se busca evaluar los resultados de una votación y asignarle una puntuación al resultado final, según el tipo de postprocesado que se haya escogido. El trabajo se ha dividido en 3 partes, en las que cada miembro implementa un tipo de postprocesado, de orma que habrá varias maneras de tratar las puntuaciones asociadas a las votaciones, pudiendo dar lugar a diferentes puntuaciones dependiendo del método que se escoja. Las funcionalidades implementadas son las siguientes:
 
 * **Ley d'Hont**: este método consiste en dividir los resultados obtenidos en cada una de las opciones y el número de escaños asignados a esa opción más uno. Reparte los escaños dentro de una circunscripción de manera proporcional. Para cada escaño a asignar, se calcula el cociente de cada opción, y a los cocientes más altos serán aquellos a los que se le asigne un escaño. Este sistema es el utilizado en las elecciones políticas en España para contar los escaños de cada partido.
@@ -186,7 +186,7 @@ Para la implementación de las funcionalidades añadidas, hemos seguido los sigu
 5. Tras esto, el desarrollador debe mover su tarea a Done y cerrar la issue.
 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo 
 Durante el desarrollo del proyecto, los integrantes del grupo han usado el mismo entorno de desarrollo. Como IDE se ha usado Visual Studio Code,ya que todos los miembros del equipo estaban acostumbrados a esta herramienta.Como sistema operativo se ha usado Ubuntu 24.04.1 LTS tal y como se pedía en la asignatura, y para la ejecución del sistema se ha usado un entorno virtual de python en el que se instalan todas las dependencias necesarias para la correcta ejecución de la aplicación.
 
 Para la instalación del sistema operativo, todos los integrantes de nuestro grupo han utilizado un USB booteable el cual instala la versión de Ubuntu 24.04.1 LTS. Todos los integrantes del grupo al completo han instalado Ubuntu en una partición de sus discos duros (Carlos Cano Gómez, Ángel Martín Núñez y Ginés Pastor Fernández), ya que era lo más cómodo para trabajar con la asignatura.
