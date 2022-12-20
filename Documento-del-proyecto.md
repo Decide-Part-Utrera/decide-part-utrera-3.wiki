@@ -7,7 +7,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Martín Núñez, Ángel](https://github.com/angmarnun1) | 65 | 7 | 266 | 6 | 4 | Implentación de la funcionalidad de votaciones con varias preguntas y sus respectivos tests.
 [Mendoza Matos, Sergio Eduardo](https://github.com/sergiomdza) | 62 | 7 | 251 | 6 | 4 | Descripción breve
 [Pastor Fernández, Ginés](https://github.com/Ginpasfer) | 71 | 42 | 388 | 8 | 4 | Implementación de la funcionalidad Ley Dhont y método Imperiali, así como sus pruebas correspondientes.
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | -
+**TOTAL** | 266 | 70 | 1318 | 28 | 15 | -
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
