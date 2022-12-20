@@ -32,7 +32,7 @@ La labor de nuestro equipo consiste en ofrecer funcionalidades relacionadas al p
 
 * **Método Imperiali**: Método de postprocesado de una votación que se utilizó en Italia, entre los años 1956 y 1991. Este método consiste en aplicar una fórmula que se utiliza en los sistemas de representación proporcional con el fin de representar el número de votos requeridos para obtener un escaño. Si se elige un número “n” de escaños y se recogen “m” votos válidos, se establece un cociente ‘q’ que servirá para repartir los votos. Este cociente se calcula de la siguiente manera: “q = m / (n+2)”, aproximando el resultado al entero más próximo. Por lo que de esta manera se hará un reparto de escaños en cuanto a la cantidad de votos recibidos por cada candidato, siendo el número de escaños el cociente de dividir el número de votos entre ‘q’. Además, si al hacer el reparto de escaños todavía queda alguno que no se le haya asignado a ningún partido, este se asignará por el método del resto mayor; en este método se le asigna el escaño al partido que más votos residuo tenga, siendo votos residuo el resto de dividir el número de votos entre ‘q’.
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+### Descripción del sistema 
 El subsitema realizado por los componentes de nuestro equipo de trabajo se enfoca en el módulo de postprocesado, encargado de recibir la información obtenida del módulo voting, postprocesarla (como su nombre indica) y pasarla al módulo de visualización.
 Nuestro incremento ha consistido en crear 5 funciones relacionadas al postprocesado.
 
@@ -156,7 +156,7 @@ Esta fórmula es muy utilizada en sistemas de representación proprocional, para
 q\:=\:\frac{m}{n}
   
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+### Visión global del proceso de desarrollo  
 Para la realización del proyecto, de decidió realizar una integración junto a otros dos grupos. De esta forma, se opta por un proyecto part.  
 
 Para dicha integración se creó una organización dentro de GitHub, desde la cual partirían los tres repositorios de los grupos y el repositorio final donde se integraría todo.  
